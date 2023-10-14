@@ -28,6 +28,9 @@ EL sensor utiliza protocolos de comunicación I2C o SPI para traspasar data al m
 * SDA -> 21
 * SCL -> 22
 
+Para más información visitar el siguiente [link](https://randomnerdtutorials.com/bme280-sensor-arduino-pressure-temperature-humidity/).
+
+
 ![bme280](https://www.mechatronicstore.cl/wp-content/uploads/2020/08/Nuevo-BME280-Sensor-Digital-de-temperatura-Feuchtigkeit-Luftdruck-de-Sensor-m-dulo-I2C-SPI-1-8.jpg_q50.jpg)
 
 ## DS18B20
@@ -37,6 +40,8 @@ El sensor DS18B20 es un sensor de temperatura, el cual usamos su versión aprueb
 * Rojo -> 5V
 * Negro -> GND
 * Amarillo -> 4
+
+Para más información visitar el siguiente [link](https://naylampmechatronics.com/blog/46_tutorial-sensor-digital-de-temperatura-ds18b20.html).
 
 ![sonda](https://media.naylampmechatronics.com/upload/stblog/1/46/14/4614large.jpg)
 
@@ -51,6 +56,8 @@ El sensor posee 5 puertos, pero en nuestro caso, ocuparemos solo 4, conectados a
 * GND -> GND
 * OUT ->
 
+Para más información visitar el siguiente [link](https://how2electronics.com/uv-sensor-ml8511-arduino-uv-ray-intensity-meter/).
+
 ![ml8511](https://how2electronics.com/wp-content/uploads/2019/08/ML8511-UV-Sensor-Breakout-Board-Analog.jpg)
 
 ## BH1750
@@ -62,5 +69,6 @@ El sensor BH1750 es un sensor que mide la intensidad lumínica con la que está 
 * SDA -> 21
 * SCL -> 22
 
+Para más información visitar el siguiente [link](https://randomnerdtutorials.com/arduino-bh1750-ambient-light-sensor/).
 
 ![bh1750](https://naylampmechatronics.com/170-large_default/modulo-sensor-de-luz-digital-bh1750.jpg)
