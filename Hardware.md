@@ -1,4 +1,4 @@
-El hardware utilizado para la captura de datos es la siguiente
+El hardware utilizado para la captura de datos es el siguiente
 
 # ESP-32 LILYGO T18_3.0 
 
