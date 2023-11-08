@@ -7,6 +7,9 @@ El trabajo presentado fue realizado por:
 * Gaspar Navarro Cornejo.
 * Ignacio Salas Fabres.
 
+Con la supervisión del profesor:
+* José Lino Contreras.
+
 ![image](https://github.com/narmijoc/proyecto_inf276/assets/93409021/2e41f759-fcf0-4571-9c24-3d0064588bfd)
 
 ***
