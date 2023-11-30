@@ -15,8 +15,8 @@ Los sensores utilizados para la captura de datos son los siguientes:
 * DS18B20 - Sensor/Sonda de temperatura.
 * ML8511 - Sensor de luz y radiación ultravioleta.
 * BH1750 - Sensor de intensidad luminosa.
-* ldflds - 
-* kdmfkdmf -
+* HD-38  - Sensor de Humedad de Suelo Resistente a la Corrosión 3.3-12V 
+* TDS Sensor Meter - Sensor de Medición de sólidos disueltos 0 – 1000 ppm 
 
 ## BME280
 El sensor BME280 lo utilizamos para realizar las mediciones meteorológicas, como lo son humedad, presión atmosférica y temperatura ambiental, además podemos estimar la altitud mediante la presión. 
