@@ -51,7 +51,11 @@ int readSensor_soil_humidity() {
 ```
 
 # APP
+La aplicación está desarrollada en Android Studio utilizando Kotlin. minSdk 23, targetSdk 32, compileSdk 33.
 
-Para la aplicación la principal librería que utilizamos es blueJhrLibrary (https://github.com/jose-jhr/blueJhrLibrary)
+
+Para la aplicación la principal librería que utilizamos es blueJhrLibrary (https://github.com/jose-jhr/blueJhrLibrary).
+La cual es utilizada para la conexión bluetooth, con esta librería podemos ver fácilmente a los dispositivos vinculados sin tener que realizar el código de la conexión bluetooth desde 0.
+
 
  
