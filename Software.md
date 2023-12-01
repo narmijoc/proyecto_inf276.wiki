@@ -51,4 +51,7 @@ int readSensor_soil_humidity() {
 ```
 
 # APP
-blallsdl
+
+Para la aplicación la principal librería que utilizamos es blueJhrLibrary (https://github.com/jose-jhr/blueJhrLibrary)
+
+ 
