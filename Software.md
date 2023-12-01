@@ -106,4 +106,64 @@ Este fragmento de código es utilizado para separar los valores del string que r
                     }
                 }
 ```
+
+
+Para guardar los Datos usamos SQlite, y al exportar una medición realizada los datos son guardados en la carpeta Download del dispositivo Android, en la cual se creará una carpeta llamada "archivosCSV".
+
+El siguiente código muestra como se van guardando los datos en la base de datos, verificando antes si el checkbox correspondiente está activado:
+
+```
+                //Verficar si estado boton es igual a true, si es asi guardar en base de datos
+                if (medicion_start == true) {
+                    //si no etsan vacios procedo a guardar
+                    var registro = ContentValues()
+                    val currentDateAndTime: String =
+                        SimpleDateFormat("yyyy-MM-dd HH:mm:ss").format(Date())
+
+                    registro.put("_medicionID",bdMedicionID)
+                    registro.put("nombre", bdNombre)
+                    registro.put("fecha", currentDateAndTime)
+                    registro.put("lugar", bdLugar)
+
+                    if (cBoxTemperaturaSonda.isChecked) {
+                        registro.put("tempSonda", tempSonda.toString())
+                    }
+
+                    if (cboxTemperaturaAmbiente.isChecked) {
+                        registro.put("tempAmbiente", tempAmbiente.toString())
+                    }
+
+                    if (cBoxPresion.isChecked) {
+                        registro.put("presion", presion.toString())
+                    }
+
+                    if (cBoxHumedad.isChecked) {
+                        registro.put("humedadAmbiente", humedadAmbiente.toString())
+                    }
+
+                    if (cBoxAltitud.isChecked) {
+                        registro.put("altitud", altitud.toString())
+                    }
+
+                    if (cBoxUV.isChecked) {
+                        registro.put("UV", uv.toString())
+                    }
+
+                    if (cBoxLight.isChecked) {
+                        registro.put("lightIntensity", lightIntensity.toString())
+                    }
+
+                    if (cBoxHumedadSuelo.isChecked) {
+                        registro.put("humedadSuelo", humedadSuelo.toString())
+                    }
+
+                    if (cBoxTDS.isChecked) {
+                        registro.put("ppm", ppm.toString())
+                    }
+                    baseDatos.insert("mediciones", null, registro)
+                    txtLugar.text = ""
+                    txtNombre.text = ""
+
+                }
+```
  
